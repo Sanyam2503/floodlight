@@ -1,0 +1,5 @@
+{
+  "name": "Floodlight Plan Generator",
+  "description": "An intelligent web application that analyzes a website and generates a comprehensive Floodlight marketing plan using Google's Gemini API with Search Grounding for up-to-date and accurate insights.",
+  "requestFramePermissions": []
+}
